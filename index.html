@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FlareFinder AI</title>
+    
+    <!-- 1. Add Tailwind CSS (for styling) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- 2. Add the Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- 3. Add Global Styles -->
+    <style>
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #f8fafc;
+      }
+      /* Hide scrollbar for clean horizontal scrolling */
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+    </style>
+    <script>
+      // Safety check: Polyfill process.env to prevent crashes in browser
+      if (typeof process === 'undefined') {
+        window.process = { env: {} };
+      }
+    </script>
+  </head>
+  <body>
+    <p>Hello world</p>
+    <div id="root"></div>
+    <!-- 4. Keep pointing to your src/main.tsx -->
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
