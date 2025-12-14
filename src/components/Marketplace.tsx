@@ -1,6 +1,6 @@
 
 import React, { useEffect, useState } from 'react';
-import { ShoppingBag, Star, TrendingUp, Users, ShieldCheck, ExternalLink, RefreshCw, List, Trash2, CheckSquare, Square, ChefHat, ScanLine, ArrowRight, Loader2, Plus, Sparkles } from 'lucide-react';
+import { ShoppingBag, Star, TrendingUp, Users, ShieldCheck, ExternalLink, List, Trash2, CheckSquare, Square, ChefHat, ScanLine, Loader2, Plus, Sparkles } from 'lucide-react';
 import { db } from '../services/db';
 import { getMarketplaceRecommendations, getGlobalInsights, generateSafeMealPlan, analyzeRestaurantMenu } from '../services/geminiService';
 import type { MarketplaceProduct, GlobalInsight, ShoppingListItem, DayPlan, MenuAnalysis } from '../types';

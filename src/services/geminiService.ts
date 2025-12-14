@@ -1,6 +1,6 @@
 
 import { GoogleGenAI, Type } from "@google/genai";
-import type { AppState, FoodLog, BehaviorLog, Reminder, UserProfile, DeepAnalysis, MarketplaceProduct, SimulationResult, GlobalInsight, FoodSensitivity, FlareDetectiveReport, LabReport, Recipe, DayPlan, Biomarker, MenuAnalysis } from "../types";
+import type { AppState, FoodLog, BehaviorLog, Reminder, UserProfile, DeepAnalysis, MarketplaceProduct, SimulationResult, GlobalInsight, FoodSensitivity, FlareDetectiveReport, DayPlan, Biomarker, MenuAnalysis } from "../types";
 // @ts-ignore
 import * as pdfjsLib from 'pdfjs-dist';
 
@@ -1053,11 +1053,6 @@ export const runFlareDetective = async (state: AppState): Promise<FlareDetective
     const user = state.user;
     const cutoff = new Date();
     cutoff.setHours(cutoff.getHours() - 72); 
-    const recentLogs = JSON.stringify({
-        foods: state.foodLogs.filter(l => new Date(l.timestamp) >= cutoff),
-        behaviors: state.behaviorLogs.filter(l => new Date(l.timestamp) >= cutoff),
-        user: { condition: user?.condition, triggers: user?.knownTriggers }
-    });
 
     const prompt = `Act as a Medical Detective for ${user?.name}.
     A flare spike was reported. Analyze the LAST 72 HOURS of logs.
