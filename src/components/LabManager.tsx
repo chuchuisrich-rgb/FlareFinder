@@ -1,10 +1,10 @@
 
 import React, { useState, useEffect } from 'react';
-import { Upload, FileText, CheckCircle2, AlertTriangle, X, Loader2, Scan, BarChart3, PieChart, Info, Search, FlaskConical, Dna, Activity, ChevronDown, ChevronUp, Plus, TrendingUp } from 'lucide-react';
+import { Upload, FileText, CheckCircle2, AlertTriangle, X, Loader2, BarChart3, Info, Search, FlaskConical, Dna, Activity, ChevronDown, ChevronUp, TrendingUp } from 'lucide-react';
 import { db } from '../services/db';
 import { parseLabResults } from '../services/geminiService';
-import type { FoodSensitivity, AppState, LabReport, Biomarker } from '../types';
-import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, Legend } from 'recharts';
+import type { FoodSensitivity, LabReport, Biomarker } from '../types';
+import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from 'recharts';
 
 export const LabManager: React.FC<{ onClose: () => void }> = ({ onClose }) => {
   const [sensitivities, setSensitivities] = useState<FoodSensitivity[]>([]);

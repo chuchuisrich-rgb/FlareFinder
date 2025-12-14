@@ -3,7 +3,7 @@ import React, { useEffect, useState } from 'react';
 import { db } from '../services/db';
 import { generatePatternInsights, getSmartReminders, runFlareDetective } from '../services/geminiService';
 import type { AppState, Reminder, DeepAnalysis, FlareDetectiveReport } from '../types';
-import { Sparkles, TrendingUp, TrendingDown, Activity, Bell, Clock, Beaker, Shield, AlertOctagon, RefreshCw, FileText, CheckCircle2, Flame, Copy, X, ArrowRight, ScanLine, Search, Camera, ScanBarcode, Microscope, CalendarHeart, Loader2, Layers, AlertTriangle, Plus, CloudSun, Utensils, Smile, Heart, Sunrise, CloudRain, Sun, HelpCircle, MessageCircle, AlertCircle } from 'lucide-react';
+import { Sparkles, Activity, Bell, Clock, FileText, CheckCircle2, Flame, Copy, X, ArrowRight, Search, Microscope, CalendarHeart, Loader2, Layers, AlertTriangle, Plus, CloudSun, Utensils, Smile, Heart, Sunrise, CloudRain, Sun, HelpCircle } from 'lucide-react';
 import {
   AreaChart,
   Area,
@@ -170,7 +170,6 @@ export const Dashboard: React.FC = () => {
   
   // Count items for UI feedback
   const labCount = data?.user?.labReports?.length || 0;
-  const logCount = (data?.foodLogs.length || 0) + (data?.behaviorLogs.length || 0);
 
   return (
     <div className="space-y-6 pb-20">

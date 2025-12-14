@@ -1,6 +1,6 @@
 
-import React, { useState, useEffect, useRef } from 'react';
-import { Camera, Upload, Loader2, CheckCircle, AlertCircle, Plus, Flame, Leaf, HelpCircle, Utensils, ArrowRight, Sparkles, Clock, Calendar, Trash2, X, ThumbsUp, ThumbsDown, Check, Edit2, Keyboard, FlaskConical, AlertTriangle, ShieldCheck, ScanBarcode, ShoppingCart, ListPlus, Activity, ChefHat, Droplet } from 'lucide-react';
+import React, { useState, useEffect } from 'react';
+import { Camera, Loader2, Flame, Leaf, Utensils, ArrowRight, Sparkles, Clock, Calendar, Trash2, X, ThumbsUp, ThumbsDown, Check, Keyboard, FlaskConical, AlertTriangle, ScanBarcode, ListPlus, Activity, ChefHat, Droplet } from 'lucide-react';
 import { analyzeFoodImage, processVoiceCommand, simulateMealImpact, scanGroceryProduct } from '../services/geminiService';
 import { db } from '../services/db';
 import type { FoodLog, FoodItem, SimulationResult, ShoppingListItem } from '../types';

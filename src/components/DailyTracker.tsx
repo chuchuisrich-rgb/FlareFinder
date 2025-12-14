@@ -3,7 +3,7 @@ import React, { useState } from 'react';
 import { db } from '../services/db';
 import { processVoiceCommand } from '../services/geminiService';
 import type { BehaviorLog } from '../types';
-import { Droplet, Moon, CloudSun, Dumbbell, Zap, Smile, Activity, Brain, UserPlus } from 'lucide-react';
+import { Droplet, Moon, CloudSun, Dumbbell, Smile, Activity, Brain, UserPlus } from 'lucide-react';
 import { VoiceRecorder } from './VoiceRecorder';
 
 export const DailyTracker: React.FC = () => {
